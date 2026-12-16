@@ -52,3 +52,9 @@
 // type User = {
 //   age: number;
 // };
+
+
+type ID = string | number;
+// interface ID = string | number; //오류
+
+type Point = [number, number]
